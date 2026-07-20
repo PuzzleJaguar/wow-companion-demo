@@ -1,0 +1,389 @@
+/* Guides */
+.guides-header {
+  margin-bottom: 16px;
+}
+
+.guides-header h2 {
+  margin: 4px 0 8px;
+}
+
+.guides-header p:last-child {
+  margin-bottom: 0;
+}
+
+.guides-nav {
+  overflow-x: auto;
+}
+
+.guides-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+.guides-browser {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  padding: 0;
+}
+
+.guides-expansion-tabs #guides-tab-classic:checked ~ .talent-tab-list label[for="guides-tab-classic"],
+.guides-expansion-tabs #guides-tab-burning-crusade:checked ~ .talent-tab-list label[for="guides-tab-burning-crusade"],
+.guides-expansion-tabs #guides-tab-wrath:checked ~ .talent-tab-list label[for="guides-tab-wrath"] {
+  background: rgba(147, 197, 253, 0.1);
+  box-shadow: inset 0 -2px 0 var(--color-link);
+  color: #ffffff;
+}
+
+.guides-expansion-tabs .talent-tab-list {
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  overflow-x: auto;
+}
+
+.guides-expansion-tabs .talent-tab-label {
+  min-width: 0;
+  text-align: center;
+}
+
+.guides-expansion-tabs .talent-tab-label:first-child {
+  border-top-left-radius: var(--radius-lg);
+}
+
+.guides-expansion-tabs .talent-tab-label:last-child {
+  border-top-right-radius: var(--radius-lg);
+}
+
+.guides-tab-panels {
+  display: block;
+}
+
+.guides-expansion-tabs #guides-tab-classic:checked ~ .guides-tab-panels .guides-tab-panel-classic,
+.guides-expansion-tabs #guides-tab-burning-crusade:checked ~ .guides-tab-panels .guides-tab-panel-burning-crusade,
+.guides-expansion-tabs #guides-tab-wrath:checked ~ .guides-tab-panels .guides-tab-panel-wrath {
+  display: block;
+}
+
+.guides-empty-state {
+  min-height: 230px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 38px 24px;
+  text-align: center;
+}
+
+.guides-empty-kicker {
+  color: #e6cc80;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.guides-empty-state h3 {
+  margin: 8px 0 0;
+}
+
+.guides-empty-state p {
+  max-width: 540px;
+  margin: 10px 0 0;
+  color: var(--color-text-muted);
+}
+
+.guides-collection {
+  padding: 24px;
+}
+
+.guides-collection-header {
+  margin-bottom: 18px;
+}
+
+.guides-collection-header h3 {
+  margin: 8px 0 0;
+}
+
+.guides-collection-header p {
+  margin: 8px 0 0;
+  color: var(--color-text-muted);
+}
+
+.guide-link-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.guide-link-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-width: 0;
+  padding: 13px 14px;
+  background: var(--color-input-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-link);
+  transition: background 120ms ease, border-color 120ms ease;
+}
+
+.guide-link-card:visited {
+  color: var(--color-link);
+}
+
+.guide-link-card:hover,
+.guide-link-card:focus-visible {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: var(--color-border-strong);
+  color: var(--color-link-hover);
+}
+
+.guide-link-main {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+}
+
+.guide-link-icon {
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+}
+
+.guide-link-name {
+  display: block;
+  min-width: 0;
+  font-weight: 700;
+}
+
+.guide-availability-note {
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+
+.guide-level-range {
+  flex: 0 0 auto;
+  padding: 3px 7px;
+  background: rgba(230, 204, 128, 0.12);
+  border: 1px solid rgba(230, 204, 128, 0.25);
+  border-radius: var(--radius-sm);
+  color: #e6cc80;
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.class-guides-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.class-guides-header > div:first-child {
+  min-width: 0;
+}
+
+.class-guide-context {
+  display: flex;
+  flex: 0 0 auto;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 7px;
+}
+
+.class-guide-context span {
+  padding: 5px 9px;
+  background: rgba(230, 204, 128, 0.1);
+  border: 1px solid rgba(230, 204, 128, 0.22);
+  border-radius: var(--radius-sm);
+  color: #e6cc80;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.class-guide-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.class-guide-card {
+  --class-guide-accent: var(--color-link);
+  min-width: 0;
+  overflow: hidden;
+  background: var(--color-input-bg);
+  border: 1px solid var(--color-border);
+  border-top: 2px solid var(--class-guide-accent);
+  border-radius: var(--radius-md);
+  box-shadow: 0 7px 18px rgba(0, 0, 0, 0.16);
+}
+
+.class-guide-card[data-class="death-knight"] {
+  --class-guide-accent: #c41e3a;
+}
+
+.class-guide-card[data-class="druid"] {
+  --class-guide-accent: #ff7c0a;
+}
+
+.class-guide-card[data-class="hunter"] {
+  --class-guide-accent: #aad372;
+}
+
+.class-guide-card[data-class="mage"] {
+  --class-guide-accent: #3fc7eb;
+}
+
+.class-guide-card[data-class="paladin"] {
+  --class-guide-accent: #f48cba;
+}
+
+.class-guide-card[data-class="priest"] {
+  --class-guide-accent: #ffffff;
+}
+
+.class-guide-card[data-class="rogue"] {
+  --class-guide-accent: #fff468;
+}
+
+.class-guide-card[data-class="shaman"] {
+  --class-guide-accent: #0070dd;
+}
+
+.class-guide-card[data-class="warlock"] {
+  --class-guide-accent: #8788ee;
+}
+
+.class-guide-card[data-class="warrior"] {
+  --class-guide-accent: #c69b6d;
+}
+
+.class-guide-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 16px 14px;
+  background: rgba(255, 255, 255, 0.025);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.class-guide-icon {
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.32);
+}
+
+.class-guide-title {
+  min-width: 0;
+}
+
+.class-guide-title h4 {
+  margin: 0;
+  color: var(--class-guide-accent);
+  font-size: 1.05rem;
+}
+
+.class-guide-title span {
+  display: block;
+  margin-top: 3px;
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.class-guide-group {
+  padding: 14px 16px 16px;
+}
+
+.class-guide-bis-group {
+  padding-top: 0;
+}
+
+.class-guide-group h5 {
+  margin: 0 0 9px;
+  color: #e6cc80;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.class-guide-bis-group h5 {
+  padding-top: 13px;
+  border-top: 1px solid var(--color-border);
+}
+
+.class-guide-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.class-guide-link {
+  display: inline-flex;
+  align-items: center;
+  flex: 1 1 128px;
+  gap: 7px;
+  min-width: 0;
+  min-height: 38px;
+  box-sizing: border-box;
+  padding: 6px 9px;
+  background: rgba(4, 10, 22, 0.52);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  color: var(--color-link);
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.2;
+  transition: background 120ms ease, border-color 120ms ease, color 120ms ease;
+}
+
+.class-guide-link:visited {
+  color: var(--color-link);
+}
+
+.class-guide-link:hover,
+.class-guide-link:focus-visible {
+  background: rgba(255, 255, 255, 0.045);
+  border-color: var(--class-guide-accent);
+  color: var(--color-link-hover);
+}
+
+.class-guide-link img {
+  flex: 0 0 25px;
+  width: 25px;
+  height: 25px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.class-guide-link span:not(.class-guide-external) {
+  min-width: 0;
+}
+
+.class-guide-overview-link {
+  justify-content: space-between;
+}
+
+.class-guide-external {
+  flex: 0 0 auto;
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+}

@@ -1,0 +1,249 @@
+/* Armory: Reputation */
+.reputations-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 0;
+}
+
+.reputation-browser {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  padding: 0;
+}
+
+.reputation-tabs #reputation-tab-classic:checked ~ .talent-tab-list label[for="reputation-tab-classic"],
+.reputation-tabs #reputation-tab-burning_crusade:checked ~ .talent-tab-list label[for="reputation-tab-burning_crusade"],
+.reputation-tabs #reputation-tab-wrath:checked ~ .talent-tab-list label[for="reputation-tab-wrath"] {
+  background: rgba(147, 197, 253, 0.1);
+  box-shadow: inset 0 -2px 0 var(--color-link);
+  color: #ffffff;
+}
+
+.reputation-tabs .talent-tab-list {
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  overflow-x: auto;
+}
+
+.reputation-tabs .talent-tab-label {
+  min-width: 0;
+}
+
+.reputation-tabs .talent-tab-label:first-child {
+  border-top-left-radius: var(--radius-lg);
+}
+
+.reputation-tabs .talent-tab-label:last-child {
+  border-top-right-radius: var(--radius-lg);
+}
+
+.reputation-tab-panels {
+  display: block;
+}
+
+.reputation-tabs #reputation-tab-classic:checked ~ .reputation-tab-panels .reputation-tab-panel-classic,
+.reputation-tabs #reputation-tab-burning_crusade:checked ~ .reputation-tab-panels .reputation-tab-panel-burning_crusade,
+.reputation-tabs #reputation-tab-wrath:checked ~ .reputation-tab-panels .reputation-tab-panel-wrath {
+  display: block;
+}
+
+.reputation-list-card {
+  background: var(--color-surface);
+  border-color: var(--color-border);
+  box-shadow: none;
+  overflow: hidden;
+  padding: 0;
+}
+
+.reputation-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.reputation-group-header {
+  align-items: center;
+  background: rgba(15, 23, 42, 0.42);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  padding: 9px 14px;
+}
+
+.reputation-group-header h4 {
+  color: #e6cc80;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  line-height: 1.2;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.reputation-group-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.reputation-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  min-width: 0;
+  padding: 12px 14px;
+}
+
+.reputation-group-list .reputation-row + .reputation-row {
+  border-top: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.reputation-row-main {
+  align-items: center;
+  display: grid;
+  gap: 0;
+  grid-template-columns: minmax(150px, 1fr) 750px minmax(120px, 1fr);
+  min-width: 0;
+}
+
+.reputation-name {
+  color: var(--color-text);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.25;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  padding-right: 10px;
+  text-align: right;
+}
+
+.reputation-standing {
+  font-size: 1rem;
+  font-weight: 400;
+  justify-self: start;
+  letter-spacing: 0;
+  line-height: 1;
+  margin-left: 10px;
+  padding: 0;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.reputation-standing-negative {
+  color: #dc2626;
+}
+
+.reputation-standing-neutral {
+  color: #eab308;
+}
+
+.reputation-standing-positive {
+  color: #22c55e;
+}
+
+.reputation-standing-exalted {
+  color: #28a687;
+}
+
+.reputation-progress-label {
+  align-items: center;
+  color: var(--color-text);
+  display: flex;
+  font-size: 0.86rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 400;
+  line-height: 1.25;
+  min-width: 0;
+  overflow: hidden;
+  padding: 0 10px;
+  inset: 0;
+  justify-content: center;
+  pointer-events: none;
+  position: absolute;
+  text-align: center;
+  text-overflow: ellipsis;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.72);
+  white-space: nowrap;
+  z-index: 1;
+}
+
+.reputation-progress-shell {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  height: 30px;
+  justify-content: center;
+  position: relative;
+  width: 750px;
+}
+
+.reputation-progress-track {
+  border-radius: 0;
+  height: 100%;
+  width: 100%;
+}
+
+.reputation-progress-track::-webkit-progress-value {
+  border-radius: 0;
+}
+
+.reputation-progress-track::-moz-progress-bar {
+  border-radius: 0;
+}
+
+.reputation-progress-negative::-webkit-progress-value {
+  background: #dc2626;
+}
+
+.reputation-progress-negative::-moz-progress-bar {
+  background: #dc2626;
+}
+
+.reputation-progress-neutral::-webkit-progress-value {
+  background: #eab308;
+}
+
+.reputation-progress-neutral::-moz-progress-bar {
+  background: #eab308;
+}
+
+.reputation-progress-positive::-webkit-progress-value {
+  background: #22c55e;
+}
+
+.reputation-progress-positive::-moz-progress-bar {
+  background: #22c55e;
+}
+
+.reputation-progress-exalted::-webkit-progress-value {
+  background: #28a687;
+}
+
+.reputation-progress-exalted::-moz-progress-bar {
+  background: #28a687;
+}
+
+.reputation-empty-state {
+  align-items: center;
+  background:
+    linear-gradient(135deg, rgba(230, 204, 128, 0.08), rgba(37, 99, 235, 0.06)),
+    rgba(15, 23, 42, 0.32);
+  display: flex;
+  flex-direction: column;
+  min-height: 190px;
+  justify-content: center;
+  padding: 28px;
+  text-align: center;
+}
+
+.reputation-empty-state h3 {
+  color: var(--color-text);
+  margin: 0 0 8px;
+}
+
+.reputation-empty-state p {
+  color: var(--color-text-muted);
+  margin: 0;
+  max-width: 460px;
+}

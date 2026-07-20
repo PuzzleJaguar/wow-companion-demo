@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Create or manage the account shared by WoW Companion and the Hyjal game realm."
+    />
+    <title>Account | WoW Companion</title>
+    
+      <meta property="og:type" content="website" />
+      <meta property="og:title" content="WoW Companion — Static Demo" />
+      <meta property="og:description" content="Explore a database-free character, guild, account, and auction house showcase." />
+      <meta property="og:image" content="https://puzzlejaguar.github.io/wow-companion/og.png" />
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:image" content="https://puzzlejaguar.github.io/wow-companion/og.png" />
+    
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/styles.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/guides.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/tables.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/armory.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/armory-statistics.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/armory-reputation.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/armory-achievements.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/armory-raids.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/armory-talents.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/realm-features.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/responsive.css?v=f93255d76aba"
+      />
+    
+    
+      <link rel="stylesheet" href="../../static/css/static-demo.css?v=f93255d76aba" />
+    
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    
+    <aside class="static-demo-banner" aria-label="Static demo notice">
+      <strong>Static Demo</strong>
+      <span>Sample data only — no database or game server is connected.</span>
+    </aside>
+    
+    <header class="site-header">
+      <h1><a class="site-title" href="../../">WoW Companion</a></h1>
+      <nav aria-label="Primary navigation">
+        <a href="../../">Dashboard</a>
+        <a href="../../phase/">Phases</a>
+        <a href="../../roster/">Roster</a>
+        <a href="../../guilds/">Guilds</a>
+        <a href="../../auction-house/">Auction House</a>
+        <a href="../../guides/">Guides</a>
+        <a href="../" aria-current="page">Account</a>
+      </nav>
+    </header>
+
+    <main class="container" id="main-content">
+      
+        
+      
+      
+<section class="account-shell">
+  <header class="page-header account-header">
+    <p class="eyebrow">Hyjal account services</p>
+    <h2>Your account</h2>
+    <p>
+      
+        Manage the password shared by this website and the game client.
+      
+    </p>
+  </header>
+
+  
+    <div class="account-layout account-layout-signed-in">
+      <section class="card account-form-card" aria-labelledby="password-heading">
+        <div class="form-heading">
+          <p class="eyebrow">Security</p>
+          <h3 id="password-heading">Change password</h3>
+          <p>This immediately updates your login for both the website and game world.</p>
+        </div>
+        <form class="account-form" method="post" action="#" data-static-demo-action="password">
+          <input type="hidden" name="csrf_token" value="9jAQT-2QdBJ28TYl36iHvLHTzgOMUWUmg7tQ1_4pv5M" />
+          <label for="current-password">Current password</label>
+          <input id="current-password" name="current_password" type="password" autocomplete="current-password" required />
+
+          <label for="new-password">New password</label>
+          <input id="new-password" name="new_password" type="password" autocomplete="new-password" minlength="8" maxlength="16" required />
+          <span class="field-help">8–16 characters, with no spaces.</span>
+
+          <label for="new-password-confirmation">Confirm new password</label>
+          <input id="new-password-confirmation" name="password_confirmation" type="password" autocomplete="new-password" minlength="8" maxlength="16" required />
+
+          <button type="submit">Update password</button>
+        </form>
+      </section>
+
+      
+
+      <section class="card account-profile-card" aria-labelledby="account-profile-heading">
+        <span class="account-status"><span aria-hidden="true"></span> Signed in</span>
+        <h3 id="account-profile-heading">Demo_player</h3>
+        <p>Your account name is the same name you use in the WoW client.</p>
+        <form method="post" action="#" data-static-demo-action="logout" data-static-demo-target="../">
+          <input type="hidden" name="csrf_token" value="9jAQT-2QdBJ28TYl36iHvLHTzgOMUWUmg7tQ1_4pv5M" />
+          <button type="submit">Sign out</button>
+        </form>
+      </section>
+    </div>
+
+    <section class="account-character-section" aria-labelledby="account-characters-heading">
+      <header class="account-character-header">
+        <div>
+          <h3 id="account-characters-heading">Your characters</h3>
+          <p>Characters connected to this account.</p>
+        </div>
+        
+          <span class="account-character-count">
+            1 character
+          </span>
+        
+      </header>
+
+      
+        <div class="data-table-wrap">
+          <table class="data-table roster-table-layout" aria-label="Your characters">
+            <thead>
+              <tr>
+                <th>Status</th>
+                <th>Character</th>
+                <th>Level</th>
+                <th>Guild</th>
+                <th>Last Online</th>
+              </tr>
+            </thead>
+            <tbody>
+              
+                <tr
+                  class="clickable-row account-character-row"
+                  data-href="../../armory/aegis/"
+                >
+                  <td>
+                    <span
+                      class="dot online-dot"
+                      aria-label="Online"
+                    ></span>
+                  </td>
+                  <td>
+                    <a
+                      class="roster-character"
+                      href="../../armory/aegis/"
+                    >
+                      
+                        <img
+                          src="../../static/images/race-icons/race_human_male.webp"
+                          alt="Human"
+                          class="roster-icon"
+                          width="20"
+                          height="20"
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      
+                      
+                        <img
+                          src="../../static/images/class-icons/class_paladin.webp"
+                          alt="Paladin"
+                          class="roster-icon"
+                          width="20"
+                          height="20"
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      
+                      <span class="roster-character-name class-paladin">
+                        Aegis
+                      </span>
+                    </a>
+                  </td>
+                  <td>80</td>
+                  <td>
+                    
+                      <a
+                        href="../../guild/keepers-of-hyjal/"
+                        class="guild-link"
+                      >
+                        Keepers of Hyjal
+                      </a>
+                    
+                  </td>
+                  <td>Online now</td>
+                </tr>
+              
+            </tbody>
+          </table>
+        </div>
+      
+    </section>
+  
+</section>
+
+    </main>
+    <script
+      src="../../static/js/site.js?v=f93255d76aba"
+      defer
+    ></script>
+    
+    <script
+      src="../../static/js/static-demo.js?v=f93255d76aba"
+      defer
+    ></script>
+    
+    
+<script src="../../static/js/account.js?v=f93255d76aba" defer></script>
+
+  </body>
+</html>

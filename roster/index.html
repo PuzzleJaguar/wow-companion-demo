@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Search and filter player and bot characters on the Hyjal realm."
+    />
+    <title>Character Roster | WoW Companion</title>
+    
+      <meta property="og:type" content="website" />
+      <meta property="og:title" content="WoW Companion — Static Demo" />
+      <meta property="og:description" content="Explore a database-free character, guild, account, and auction house showcase." />
+      <meta property="og:image" content="https://puzzlejaguar.github.io/wow-companion/og.png" />
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:image" content="https://puzzlejaguar.github.io/wow-companion/og.png" />
+    
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/styles.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/guides.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/tables.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/armory.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/armory-statistics.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/armory-reputation.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/armory-achievements.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/armory-raids.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/armory-talents.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/realm-features.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/responsive.css?v=f93255d76aba"
+      />
+    
+    
+      <link rel="stylesheet" href="../static/css/static-demo.css?v=f93255d76aba" />
+    
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    
+    <aside class="static-demo-banner" aria-label="Static demo notice">
+      <strong>Static Demo</strong>
+      <span>Sample data only — no database or game server is connected.</span>
+    </aside>
+    
+    <header class="site-header">
+      <h1><a class="site-title" href="../">WoW Companion</a></h1>
+      <nav aria-label="Primary navigation">
+        <a href="../">Dashboard</a>
+        <a href="../phase/">Phases</a>
+        <a href="./" aria-current="page">Roster</a>
+        <a href="../guilds/">Guilds</a>
+        <a href="../auction-house/">Auction House</a>
+        <a href="../guides/">Guides</a>
+        <a href="../account/">Account</a>
+      </nav>
+    </header>
+
+    <main class="container" id="main-content">
+      
+        
+      
+      
+
+
+<h2>Character Roster</h2>
+
+
+
+<form
+  id="roster-filter-form"
+  class="table-toolbar"
+  method="get"
+  action="./"
+  role="search"
+>
+  <input
+    type="search"
+    id="roster-search"
+    name="q"
+    value=""
+    maxlength="100"
+    placeholder="Search roster..."
+    class="toolbar-search "
+    aria-label="Search roster"
+  />
+
+  <select
+    id="faction-filter"
+    name="faction"
+    class="toolbar-filter toolbar-filter-md toolbar-filter-faction "
+    aria-label="Faction"
+  >
+    <option value="all" selected>Faction: All</option>
+    <option value="alliance" >Faction: Alliance</option>
+    <option value="horde" >Faction: Horde</option>
+  </select>
+
+  <select
+    id="class-filter"
+    name="class"
+    class="toolbar-filter toolbar-filter-md toolbar-filter-class "
+    aria-label="Class"
+  >
+    <option value="all" selected>Class: All</option>
+    <option value="warrior" >Class: Warrior</option>
+    <option value="paladin" >Class: Paladin</option>
+    <option value="hunter" >Class: Hunter</option>
+    <option value="rogue" >Class: Rogue</option>
+    <option value="priest" >Class: Priest</option>
+    <option value="death knight" >Class: Death Knight</option>
+    <option value="shaman" >Class: Shaman</option>
+    <option value="mage" >Class: Mage</option>
+    <option value="warlock" >Class: Warlock</option>
+    <option value="druid" >Class: Druid</option>
+  </select>
+
+  <select
+    id="kind-filter"
+    name="kind"
+    class="toolbar-filter toolbar-filter-kind "
+    aria-label="Show"
+  >
+    <option value="all" selected>Show: Everyone</option>
+    <option value="player" >Show: Players</option>
+    <option value="bot" >Show: Bots</option>
+  </select>
+
+  <label class="toolbar-checkbox roster-checkbox ">
+    <input
+      type="checkbox"
+      id="online-filter"
+      name="online"
+      value="1"
+      
+    />
+    Online Only
+  </label>
+
+  <input type="hidden" name="sort" value="last_online" />
+  <input type="hidden" name="order" value="desc" />
+  
+
+  <button type="submit" class="toolbar-reset-button">Apply</button>
+  <a
+    id="roster-reset-filters"
+    class="toolbar-reset-button toolbar-reset-link"
+    href="./"
+  >Reset</a>
+
+  <span id="roster-count" class="toolbar-count" aria-live="polite">
+    
+    Showing 1-1 of 1
+    
+    Character
+  </span>
+</form>
+
+
+<div class="data-table-wrap">
+  <table class="data-table roster-table-layout">
+    <thead>
+      <tr>
+        <th>Status</th>
+        <th class="">
+  <a href="./?sort=name&amp;order=asc" class="sort-header-link">
+    Character 
+  </a>
+</th>
+        <th class="">
+  <a href="./?sort=level&amp;order=asc" class="sort-header-link">
+    Level 
+  </a>
+</th>
+        <th class="">
+  <a href="./?sort=guild&amp;order=asc" class="sort-header-link">
+    Guild 
+  </a>
+</th>
+        <th class="active-sort">
+  <a href="./?sort=last_online&amp;order=asc" class="sort-header-link">
+    Last Online &#9660;
+  </a>
+</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+      <tr
+        class="clickable-row"
+        data-href="../armory/aegis/"
+        data-static-demo-roster data-name="aegis" data-faction="alliance" data-class="paladin" data-kind="player" data-online="1"
+      >
+        <td>
+          
+          <span class="dot online-dot"></span>
+          
+        </td>
+        <td>
+          <a
+            class="roster-character"
+            href="../armory/aegis/"
+          >
+            
+            <img
+              src="../static/images/race-icons/race_human_male.webp"
+              alt="Human"
+              class="roster-icon"
+              width="20"
+              height="20"
+              loading="lazy"
+              decoding="async"
+            />
+            
+            
+            <img
+              src="../static/images/class-icons/class_paladin.webp"
+              alt="Paladin"
+              class="roster-icon"
+              width="20"
+              height="20"
+              loading="lazy"
+              decoding="async"
+            />
+            
+            <span
+              class="roster-character-name class-paladin"
+            >
+              Aegis
+            </span>
+          </a>
+        </td>
+        <td>80</td>
+        <td>
+          
+          <a
+            href="../guild/keepers-of-hyjal/"
+            class="guild-link"
+          >
+            Keepers of Hyjal
+          </a>
+          
+        </td>
+        <td>Online now</td>
+      </tr>
+      
+    </tbody>
+  </table>
+</div>
+
+<div class="table-pagination" id="roster-pagination" aria-label="Roster pagination">
+  <form
+    id="roster-page-size-form"
+    class="table-page-size"
+    method="get"
+    action="./"
+  >
+    
+    
+    
+    
+    
+    <input type="hidden" name="sort" value="last_online" />
+    <input type="hidden" name="order" value="desc" />
+
+    <label for="roster-page-size">Rows</label>
+    <select
+      id="roster-page-size"
+      name="page_size"
+      class="toolbar-filter table-page-size-select"
+    >
+      
+      <option value="25" >
+        25
+      </option>
+      
+      <option value="50" selected>
+        50
+      </option>
+      
+      <option value="100" >
+        100
+      </option>
+      
+    </select>
+  </form>
+
+  <div class="table-page-controls">
+    
+    <button type="button" class="table-page-button" disabled>Previous</button>
+    
+
+    <span id="roster-page-summary" class="table-page-summary">
+      Page 1 of 1
+    </span>
+
+    
+    <button type="button" class="table-page-button" disabled>Next</button>
+    
+  </div>
+</div>
+
+
+
+
+    </main>
+    <script
+      src="../static/js/site.js?v=f93255d76aba"
+      defer
+    ></script>
+    
+    <script
+      src="../static/js/static-demo.js?v=f93255d76aba"
+      defer
+    ></script>
+    
+    
+<script src="../static/js/roster.js?v=f93255d76aba" defer></script>
+
+  </body>
+</html>

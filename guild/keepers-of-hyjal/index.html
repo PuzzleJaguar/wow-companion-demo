@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Guild roster and member details for Keepers of Hyjal on Hyjal."
+    />
+    <title>Keepers of Hyjal Guild | WoW Companion</title>
+    
+      <meta property="og:type" content="website" />
+      <meta property="og:title" content="WoW Companion — Static Demo" />
+      <meta property="og:description" content="Explore a database-free character, guild, account, and auction house showcase." />
+      <meta property="og:image" content="https://puzzlejaguar.github.io/wow-companion/og.png" />
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:image" content="https://puzzlejaguar.github.io/wow-companion/og.png" />
+    
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/styles.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/guides.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/tables.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/armory.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/armory-statistics.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/armory-reputation.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/armory-achievements.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/armory-raids.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/armory-talents.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/realm-features.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/responsive.css?v=f93255d76aba"
+      />
+    
+    
+      <link rel="stylesheet" href="../../static/css/static-demo.css?v=f93255d76aba" />
+    
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    
+    <aside class="static-demo-banner" aria-label="Static demo notice">
+      <strong>Static Demo</strong>
+      <span>Sample data only — no database or game server is connected.</span>
+    </aside>
+    
+    <header class="site-header">
+      <h1><a class="site-title" href="../../">WoW Companion</a></h1>
+      <nav aria-label="Primary navigation">
+        <a href="../../">Dashboard</a>
+        <a href="../../phase/">Phases</a>
+        <a href="../../roster/">Roster</a>
+        <a href="../../guilds/" aria-current="page">Guilds</a>
+        <a href="../../auction-house/">Auction House</a>
+        <a href="../../guides/">Guides</a>
+        <a href="../../account/">Account</a>
+      </nav>
+    </header>
+
+    <main class="container" id="main-content">
+      
+        
+      
+       
+
+<section class="armory-hero guild-hero card">
+  <div
+    class="armory-hero-logo"
+  >
+    
+    <img
+      src="../../static/images/faction-icons/alliance_logo.webp"
+      alt="Alliance"
+      decoding="async"
+    />
+    
+  </div>
+
+  <div class="armory-hero-main">
+    <h2>Keepers of Hyjal</h2>
+  </div>
+</section>
+
+<section class="card summary-card guild-summary-card">
+  <div class="stat-grid">
+    <div class="stat-card">
+      <span class="stat-label">Guild Master</span>
+      
+      <a
+        href="../../armory/aegis/"
+        class="stat-value"
+      >
+        <span
+          class="class-paladin"
+        >
+          Aegis
+        </span>
+      </a>
+      
+    </div>
+    <div class="stat-card">
+      <span class="stat-label">Members</span>
+      <strong class="stat-value">1</strong>
+    </div>
+    <div class="stat-card">
+      <span class="stat-label">Online Members</span>
+      <strong class="stat-value">1</strong>
+    </div>
+    <div class="stat-card">
+      <span class="stat-label">Average Level</span>
+      <strong class="stat-value">80.0</strong>
+    </div>
+    <div class="stat-card">
+      <span class="stat-label">Highest Level</span>
+      <strong class="stat-value">80</strong>
+    </div>
+    <div class="stat-card">
+      <span class="stat-label">Lowest Level</span>
+      <strong class="stat-value">80</strong>
+    </div>
+  </div>
+
+  <div class="message-card guild-motd">
+    <span class="stat-label">Guild MOTD</span>
+    <p>Raid invites begin at 19:30 realm time.</p>
+  </div>
+</section>
+
+<div class="table-toolbar guild-member-toolbar">
+  <strong class="toolbar-title guild-toolbar-title">Members</strong>
+
+  <input
+    type="text"
+    id="guild-member-search"
+    placeholder="Search members..."
+    class="toolbar-search"
+  />
+
+  <select
+    id="guild-member-status-filter"
+    class="toolbar-filter toolbar-filter-md"
+    aria-label="Status"
+  >
+    <option value="all">Status: All</option>
+    <option value="online">Status: Online</option>
+    <option value="offline">Status: Offline</option>
+  </select>
+
+  <select
+    id="guild-member-class-filter"
+    class="toolbar-filter toolbar-filter-md toolbar-filter-class"
+    aria-label="Class"
+  >
+    <option value="all">Class: All</option>
+    
+    <option value="paladin">
+      Class: Paladin
+    </option>
+    
+  </select>
+
+  <select
+    id="guild-member-rank-filter"
+    class="toolbar-filter toolbar-filter-lg toolbar-filter-rank"
+    aria-label="Rank"
+  >
+    <option value="all">Rank: All</option>
+    
+    <option value="guild master">
+      Rank: Guild Master
+    </option>
+    
+  </select>
+
+  <button
+    type="button"
+    id="guild-member-reset-filters"
+    class="toolbar-reset-button"
+  >
+    Reset
+  </button>
+
+  <span id="guild-member-count" class="toolbar-count">
+    Showing 1 Member
+  </span>
+</div>
+
+<div class="data-table-wrap">
+  <table class="data-table guild-member-table-layout">
+    <thead>
+      <tr>
+        <th>Status</th>
+        <th data-sort-column="name">
+          <button
+            type="button"
+            class="sort-header-link roster-sort-button"
+            data-sort="name"
+          >
+            Character <span class="sort-indicator"></span>
+          </button>
+        </th>
+        <th data-sort-column="level">
+          <button
+            type="button"
+            class="sort-header-link roster-sort-button"
+            data-sort="level"
+          >
+            Level <span class="sort-indicator"></span>
+          </button>
+        </th>
+        <th data-sort-column="rank">
+          <button
+            type="button"
+            class="sort-header-link roster-sort-button"
+            data-sort="rank"
+          >
+            Rank <span class="sort-indicator"></span>
+          </button>
+        </th>
+        <th class="active-sort" data-sort-column="last_online">
+          <button
+            type="button"
+            class="sort-header-link roster-sort-button"
+            data-sort="last_online"
+          >
+            Last Online <span class="sort-indicator">&#9660;</span>
+          </button>
+        </th>
+      </tr>
+    </thead>
+    <tbody id="guild-member-table-body">
+      
+      <tr
+        class="clickable-row"
+        data-href="../../armory/aegis/"
+        data-name="aegis"
+        data-race="human"
+        data-class="paladin"
+        data-rank="guild master"
+        data-online="1"
+        data-level="80"
+        data-last-online="0"
+      >
+        <td>
+          
+          <span class="dot online-dot"></span>
+          
+        </td>
+        <td>
+          <a
+            class="roster-character"
+            href="../../armory/aegis/"
+          >
+            
+            <img
+              src="../../static/images/race-icons/race_human_male.webp"
+              alt="Human"
+              class="roster-icon"
+              width="20"
+              height="20"
+              loading="lazy"
+              decoding="async"
+            />
+             
+            <img
+              src="../../static/images/class-icons/class_paladin.webp"
+              alt="Paladin"
+              class="roster-icon"
+              width="20"
+              height="20"
+              loading="lazy"
+              decoding="async"
+            />
+            
+            <span
+              class="roster-character-name class-paladin"
+            >
+              Aegis
+            </span>
+          </a>
+        </td>
+        <td>80</td>
+        <td>Guild Master</td>
+        <td>Online now</td>
+      </tr>
+      
+    </tbody>
+  </table>
+</div>
+
+<div
+  class="table-pagination"
+  id="guild-member-pagination"
+  aria-label="Guild member pagination"
+>
+  <div class="table-page-size">
+    <label for="guild-member-page-size">Rows</label>
+    <select
+      id="guild-member-page-size"
+      class="toolbar-filter table-page-size-select"
+    >
+      <option value="25">25</option>
+      <option value="50" selected>50</option>
+      <option value="100">100</option>
+    </select>
+  </div>
+  <div class="table-page-controls">
+    <button
+      type="button"
+      id="guild-member-prev-page"
+      class="table-page-button"
+    >
+      Previous
+    </button>
+    <span id="guild-member-page-summary" class="table-page-summary">
+      Page 1 of 1
+    </span>
+    <button
+      type="button"
+      id="guild-member-next-page"
+      class="table-page-button"
+    >
+      Next
+    </button>
+  </div>
+</div>
+
+
+
+
+    </main>
+    <script
+      src="../../static/js/site.js?v=f93255d76aba"
+      defer
+    ></script>
+    
+    <script
+      src="../../static/js/static-demo.js?v=f93255d76aba"
+      defer
+    ></script>
+    
+    
+<script src="../../static/js/guild-detail.js?v=f93255d76aba" defer></script>
+
+  </body>
+</html>

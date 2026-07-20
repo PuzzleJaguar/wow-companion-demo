@@ -1,0 +1,298 @@
+/* Armory: Statistics */
+.statistics-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.statistics-titlebar {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+}
+
+.statistics-titlebar h2 {
+  margin: 0 0 4px;
+}
+
+.statistics-titlebar p {
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+.statistics-browser {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  padding: 0;
+}
+
+.statistics-return-link {
+  align-self: center;
+  color: var(--color-link);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.statistics-return-link:visited {
+  color: var(--color-link);
+}
+
+.statistics-return-link:hover,
+.statistics-return-link:focus {
+  color: var(--color-link-hover);
+}
+
+.statistics-tabs #statistics-tab-character:checked ~ .talent-tab-list label[for="statistics-tab-character"],
+.statistics-tabs #statistics-tab-skills:checked ~ .talent-tab-list label[for="statistics-tab-skills"] {
+  color: #ffffff;
+  background: rgba(147, 197, 253, 0.1);
+  box-shadow: inset 0 -2px 0 var(--color-link);
+}
+
+.statistics-tabs .talent-tab-list {
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  overflow-x: auto;
+}
+
+.statistics-tabs .talent-tab-label {
+  min-width: 0;
+}
+
+.statistics-tabs .talent-tab-label:first-child {
+  border-top-left-radius: var(--radius-lg);
+}
+
+.statistics-tabs .talent-tab-label:last-child {
+  border-top-right-radius: var(--radius-lg);
+}
+
+.statistics-tab-panels {
+  display: block;
+}
+
+.statistics-tabs #statistics-tab-character:checked ~ .statistics-tab-panels .statistics-tab-panel-character,
+.statistics-tabs #statistics-tab-skills:checked ~ .statistics-tab-panels .statistics-tab-panel-skills {
+  display: block;
+}
+
+.statistics-resource-row {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(6, minmax(150px, 1fr));
+  margin-bottom: 12px;
+  width: 100%;
+}
+
+.statistics-panel-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(6, minmax(150px, 1fr));
+}
+
+.statistics-category-card {
+  background: var(--color-surface);
+  border-color: var(--color-border);
+  box-shadow: none;
+  overflow: hidden;
+  padding: 0;
+}
+
+.statistics-category-card .section-card-header {
+  background: var(--color-input-bg);
+  border-bottom: 1px solid var(--color-border);
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  padding: 8px 11px;
+}
+
+.statistics-category-card h3 {
+  color: var(--color-text);
+  font-size: 1rem;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.statistics-resource-card {
+  grid-template-columns: minmax(0, 1fr) auto;
+  min-height: 62px;
+  width: 100%;
+}
+
+.statistics-resource-health {
+  grid-column: 3;
+}
+
+.statistics-resource-mana {
+  grid-column: 4;
+}
+
+.statistics-resource-card .slot-label::after {
+  content: "";
+}
+
+.statistics-resource-card .slot-label {
+  font-size: 1rem;
+  line-height: 1.25;
+}
+
+.statistics-resource-value {
+  color: var(--color-text);
+  font-size: 1rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  line-height: 1.25;
+  overflow: visible;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.statistics-resistance-row span {
+  align-items: center;
+  display: inline-flex;
+  gap: 8px;
+}
+
+.statistics-resistance-row img {
+  border: 1px solid rgba(156, 163, 175, 0.28);
+  border-radius: var(--radius-sm);
+  box-sizing: border-box;
+  display: block;
+  height: 22px;
+  flex: 0 0 auto;
+  object-fit: cover;
+  width: 22px;
+}
+
+.statistics-count {
+  color: var(--color-text-subtle);
+  font-size: 0.82rem;
+}
+
+.statistics-record-list {
+  display: flex;
+  flex-direction: column;
+  padding: 7px 10px 9px;
+}
+
+.statistics-record-row {
+  align-items: baseline;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  min-height: 23px;
+}
+
+.statistics-record-row span {
+  color: var(--color-text-muted);
+  font-size: 1rem;
+  line-height: 1.25;
+  min-width: 0;
+}
+
+.statistics-record-row strong {
+  color: var(--color-text);
+  font-size: 1rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.statistics-record-row.is-unavailable strong {
+  color: var(--color-text-subtle);
+}
+
+.statistics-skills-grid {
+  gap: 8px;
+  grid-template-columns: repeat(6, minmax(145px, 1fr));
+}
+
+.statistics-skill-card .section-card-header {
+  align-items: center;
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+  padding: 6px 8px;
+}
+
+.statistics-progress-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 8px;
+}
+
+.statistics-progress-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.statistics-progress-header {
+  align-items: baseline;
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+  min-width: 0;
+}
+
+.statistics-progress-header span {
+  color: var(--color-text-muted);
+  font-size: 0.84rem;
+  line-height: 1.25;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.statistics-progress-header strong {
+  color: var(--color-text);
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.statistics-progress-track {
+  -webkit-appearance: none;
+  appearance: none;
+  background: rgba(15, 23, 42, 0.74);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 999px;
+  display: block;
+  height: 8px;
+  overflow: hidden;
+  padding: 0;
+  width: 100%;
+}
+
+.statistics-progress-track::-webkit-progress-bar {
+  background: rgba(15, 23, 42, 0.74);
+  border-radius: inherit;
+}
+
+.statistics-progress-track::-webkit-progress-value {
+  background: #2563eb;
+  border-radius: inherit;
+}
+
+.statistics-progress-track::-moz-progress-bar {
+  background: #2563eb;
+  border-radius: inherit;
+}
+
+.statistics-card-empty {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  margin: 0;
+  padding: 12px 10px;
+}
+
+.statistics-empty-card {
+  padding: 22px;
+}
+
+.statistics-empty-card h3 {
+  margin-top: 0;
+}

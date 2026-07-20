@@ -1,0 +1,1391 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Dungeon preparation, routes, and encounter strategies."
+    />
+    <title>Dungeon Guides | WoW Companion</title>
+    
+      <meta property="og:type" content="website" />
+      <meta property="og:title" content="WoW Companion — Static Demo" />
+      <meta property="og:description" content="Explore a database-free character, guild, account, and auction house showcase." />
+      <meta property="og:image" content="https://puzzlejaguar.github.io/wow-companion/og.png" />
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:image" content="https://puzzlejaguar.github.io/wow-companion/og.png" />
+    
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/styles.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/guides.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/tables.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/armory.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/armory-statistics.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/armory-reputation.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/armory-achievements.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/armory-raids.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/armory-talents.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/realm-features.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../../static/css/responsive.css?v=f93255d76aba"
+      />
+    
+    
+      <link rel="stylesheet" href="../../static/css/static-demo.css?v=f93255d76aba" />
+    
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    
+    <aside class="static-demo-banner" aria-label="Static demo notice">
+      <strong>Static Demo</strong>
+      <span>Sample data only — no database or game server is connected.</span>
+    </aside>
+    
+    <header class="site-header">
+      <h1><a class="site-title" href="../../">WoW Companion</a></h1>
+      <nav aria-label="Primary navigation">
+        <a href="../../">Dashboard</a>
+        <a href="../../phase/">Phases</a>
+        <a href="../../roster/">Roster</a>
+        <a href="../../guilds/">Guilds</a>
+        <a href="../../auction-house/">Auction House</a>
+        <a href="../" aria-current="page">Guides</a>
+        <a href="../../account/">Account</a>
+      </nav>
+    </header>
+
+    <main class="container" id="main-content">
+      
+        
+      
+      
+<header class="page-header guides-header">
+  <p class="eyebrow">Guides</p>
+  <h2>Dungeon Guides</h2>
+  <p>Dungeon preparation, routes, and encounter strategies.</p>
+</header>
+
+<nav class="table-toolbar character-nav guides-nav" aria-label="Guide sections">
+  
+  <a
+    class="character-nav-link"
+    href="../classes/"
+    
+  >
+    Classes
+  </a>
+  
+  <a
+    class="character-nav-link is-active"
+    href="./"
+    aria-current="page"
+  >
+    Dungeons
+  </a>
+  
+  <a
+    class="character-nav-link"
+    href="../raids/"
+    
+  >
+    Raids
+  </a>
+  
+  <a
+    class="character-nav-link"
+    href="../attunements/"
+    
+  >
+    Attunements
+  </a>
+  
+  <a
+    class="character-nav-link"
+    href="../professions/"
+    
+  >
+    Professions
+  </a>
+  
+  <a
+    class="character-nav-link"
+    href="../reputation/"
+    
+  >
+    Reputation
+  </a>
+  
+</nav>
+
+<section class="guides-page">
+  <div class="card guides-browser">
+    <div class="guides-expansion-tabs">
+      
+      <input
+        class="talent-tab-input"
+        type="radio"
+        name="guide-expansion"
+        id="guides-tab-classic"
+        checked
+      />
+      
+      <input
+        class="talent-tab-input"
+        type="radio"
+        name="guide-expansion"
+        id="guides-tab-burning-crusade"
+        
+      />
+      
+      <input
+        class="talent-tab-input"
+        type="radio"
+        name="guide-expansion"
+        id="guides-tab-wrath"
+        
+      />
+      
+
+      <div class="talent-tab-list" role="tablist" aria-label="Guide expansions">
+        
+        <label class="talent-tab-label" for="guides-tab-classic">
+          <span>Classic</span>
+        </label>
+        
+        <label class="talent-tab-label" for="guides-tab-burning-crusade">
+          <span>The Burning Crusade</span>
+        </label>
+        
+        <label class="talent-tab-label" for="guides-tab-wrath">
+          <span>The Wrath of the Lich King</span>
+        </label>
+        
+      </div>
+
+      <div class="talent-tab-panels guides-tab-panels">
+        
+        
+        
+        
+        <div
+          class="talent-tab-panel guides-tab-panel guides-tab-panel-classic"
+        >
+          
+          <section class="guides-collection">
+            <header class="guides-collection-header">
+              <span class="guides-empty-kicker">Classic</span>
+              <h3>Dungeons Guides</h3>
+              <p>Recommended levels follow Wowhead&#39;s Classic dungeon overview. Each link opens the full Wowhead strategy guide in a new tab.</p>
+            </header>
+
+            <div class="guide-link-grid">
+              
+              <a
+                class="guide-link-card"
+                href="https://www.wowhead.com/classic/guide/ragefire-chasm-dungeon-strategy-wow-classic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Ragefire Chasm
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 13–18
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.wowhead.com/classic/guide/wailing-caverns-dungeon-strategy-wow-classic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Wailing Caverns
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 15–25
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.wowhead.com/classic/guide/deadmines-dungeon-strategy-wow-classic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    The Deadmines
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 18–23
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.wowhead.com/classic/guide/shadowfang-keep-dungeon-strategy-wow-classic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Shadowfang Keep
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 22–30
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.wowhead.com/classic/guide/the-stockade-dungeon-strategy-wow-classic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    The Stockade
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 22–30
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.wowhead.com/classic/guide/blackfathom-deeps-dungeon-strategy-wow-classic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Blackfathom Deeps
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 24–32
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.wowhead.com/classic/guide/gnomeregan-dungeon-strategy-wow-classic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Gnomeregan
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 29–38
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.wowhead.com/classic/guide/razorfen-kraul-dungeon-strategy-wow-classic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Razorfen Kraul
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 30–40
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.wowhead.com/classic/guide/scarlet-monastery-dungeon-strategy-wow-classic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Scarlet Monastery
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 26–45
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.wowhead.com/classic/guide/razorfen-downs-dungeon-strategy-wow-classic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Razorfen Downs
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 40–50
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.wowhead.com/classic/guide/uldaman-dungeon-strategy-wow-classic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Uldaman
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 42–52
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.wowhead.com/classic/guide/zulfarrak-dungeon-strategy-wow-classic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Zul&#39;Farrak
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 44–54
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.wowhead.com/classic/guide/maraudon-dungeon-strategy-wow-classic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Maraudon
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 46–55
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.wowhead.com/classic/guide/temple-of-atalhakkar-sunken-temple-dungeon-strategy-wow-classic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    The Temple of Atal&#39;Hakkar
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 50–60
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.wowhead.com/classic/guide/blackrock-depths-detention-block-dungeon-strategy-wow-classic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Blackrock Depths — Detention Block
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 52–60
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.wowhead.com/classic/guide/blackrock-depths-shadowforge-city-dungeon-strategy-wow-classic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Blackrock Depths — Shadowforge City
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 52–60
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.wowhead.com/classic/guide/lower-blackrock-spire-lbrs-dungeon-strategy-wow-classic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Lower Blackrock Spire
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 55–60
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.wowhead.com/classic/guide/upper-blackrock-spire-ubrs-dungeon-strategy-wow-classic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Upper Blackrock Spire
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 58–60
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.wowhead.com/classic/guide/dire-maul-dungeon-strategy-wow-classic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Dire Maul
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 58–60
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.wowhead.com/classic/guide/scholomance-dungeon-strategy-wow-classic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Scholomance
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 58–60
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.wowhead.com/classic/guide/stratholme-live-dungeon-strategy-wow-classic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Stratholme — Living Side
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 58–60
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.wowhead.com/classic/guide/stratholme-undead-dungeon-strategy-wow-classic"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Stratholme — Undead Side
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 58–60
+                </span>
+                
+              </a>
+              
+            </div>
+          </section>
+          
+        </div>
+        
+        
+        
+        
+        <div
+          class="talent-tab-panel guides-tab-panel guides-tab-panel-burning-crusade"
+        >
+          
+          <section class="guides-collection">
+            <header class="guides-collection-header">
+              <span class="guides-empty-kicker">The Burning Crusade</span>
+              <h3>Dungeons Guides</h3>
+              <p>Recommended levels are for Normal difficulty. Each link opens the full Icy Veins guide in a new tab.</p>
+            </header>
+
+            <div class="guide-link-grid">
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/tbc-classic/hellfire-ramparts-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Hellfire Ramparts
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 60–62
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/tbc-classic/the-blood-furnace-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    The Blood Furnace
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 61–63
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/tbc-classic/the-slave-pens-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    The Slave Pens
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 62–64
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/tbc-classic/the-underbog-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    The Underbog
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 63–65
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/tbc-classic/mana-tombs-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Mana-Tombs
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 64–66
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/tbc-classic/auchenai-crypts-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Auchenai Crypts
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 65–67
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/tbc-classic/old-hillsbrad-foothills-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Old Hillsbrad Foothills
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 66–68
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/tbc-classic/sethekk-halls-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Sethekk Halls
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 67–69
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/tbc-classic/the-black-morass-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    The Black Morass
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 68–70
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/tbc-classic/shadow-labyrinth-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Shadow Labyrinth
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 70
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/tbc-classic/the-arcatraz-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    The Arcatraz
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 70
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/tbc-classic/the-botanica-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    The Botanica
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 70
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/tbc-classic/the-mechanar-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    The Mechanar
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 70
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/tbc-classic/the-shattered-halls-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    The Shattered Halls
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 70
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/tbc-classic/the-steamvault-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    The Steamvault
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 70
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/tbc-classic/magisters-terrace-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Magisters&#39; Terrace
+                    
+                    <span class="guide-availability-note">
+                      (Opens in Phase 6)
+                    </span>
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 70
+                </span>
+                
+              </a>
+              
+            </div>
+          </section>
+          
+        </div>
+        
+        
+        
+        
+        <div
+          class="talent-tab-panel guides-tab-panel guides-tab-panel-wrath"
+        >
+          
+          <section class="guides-collection">
+            <header class="guides-collection-header">
+              <span class="guides-empty-kicker">The Wrath of the Lich King</span>
+              <h3>Dungeons Guides</h3>
+              <p>Recommended levels are for Normal difficulty. Each link opens the full Icy Veins guide in a new tab.</p>
+            </header>
+
+            <div class="guide-link-grid">
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/wotlk-classic/utgarde-keep-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Utgarde Keep
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 70–72
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/wotlk-classic/the-nexus-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    The Nexus
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 71–73
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/wotlk-classic/azjol-nerub-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Azjol-Nerub
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 72–74
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/wotlk-classic/ahn-kahet-the-old-kingdom-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Ahn&#39;kahet: The Old Kingdom
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 73–75
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/wotlk-classic/drak-tharon-keep-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Drak&#39;Tharon Keep
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 74–76
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/wotlk-classic/the-violet-hold-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    The Violet Hold
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 75–77
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/wotlk-classic/gundrak-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Gundrak
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 76–78
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/wotlk-classic/halls-of-stone-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Halls of Stone
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 77–79
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/wotlk-classic/halls-of-lightning-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Halls of Lightning
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 78–80
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/wotlk-classic/utgarde-pinnacle-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Utgarde Pinnacle
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 78–80
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/wotlk-classic/the-oculus-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    The Oculus
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 78–80
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/wotlk-classic/the-culling-of-stratholme-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    The Culling of Stratholme
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 78–80
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/wotlk-classic/trial-of-the-champion-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Trial of the Champion
+                    
+                    <span class="guide-availability-note">
+                      (Opens in Phase 8)
+                    </span>
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 80
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/wotlk-classic/the-forge-of-souls-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    The Forge of Souls
+                    
+                    <span class="guide-availability-note">
+                      (Opens in Phase 9)
+                    </span>
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 80
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/wotlk-classic/pit-of-saron-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Pit of Saron
+                    
+                    <span class="guide-availability-note">
+                      (Opens in Phase 9)
+                    </span>
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 80
+                </span>
+                
+              </a>
+              
+              <a
+                class="guide-link-card"
+                href="https://www.icy-veins.com/wotlk-classic/halls-of-reflection-dungeon-guide"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="guide-link-main">
+                  
+                  <span class="guide-link-name">
+                    Halls of Reflection
+                    
+                    <span class="guide-availability-note">
+                      (Opens in Phase 9)
+                    </span>
+                    
+                  </span>
+                </span>
+                
+                <span class="guide-level-range">
+                  Level 80
+                </span>
+                
+              </a>
+              
+            </div>
+          </section>
+          
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+    </main>
+    <script
+      src="../../static/js/site.js?v=f93255d76aba"
+      defer
+    ></script>
+    
+    <script
+      src="../../static/js/static-demo.js?v=f93255d76aba"
+      defer
+    ></script>
+    
+    
+  </body>
+</html>

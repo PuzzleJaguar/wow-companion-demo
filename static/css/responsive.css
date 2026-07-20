@@ -1,0 +1,306 @@
+/* Utilities */
+
+/* Responsive */
+@media (max-width: 900px) {
+  .armory-main,
+  .equipment-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .gear-column {
+    min-height: auto;
+  }
+
+  .paper-doll {
+    min-height: 320px;
+  }
+
+  .weapon-row {
+    grid-template-columns: 1fr;
+  }
+
+  .phase-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .statistics-panel-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .raid-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .achievement-content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .raid-boss-list {
+    grid-template-columns: 1fr;
+  }
+
+  .statistics-resource-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .statistics-resource-health,
+  .statistics-resource-mana {
+    grid-column: auto;
+  }
+
+  .class-guide-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .toolbar-search,
+  .toolbar-filter {
+    flex: 1 1 180px;
+    width: auto;
+  }
+
+  .toolbar-count {
+    flex-basis: 100%;
+    margin-left: 0;
+  }
+
+  .table-pagination {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .table-page-controls {
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 700px) {
+  .armory-hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .character-hero .armory-hero-main {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .character-hero .armory-hero-details {
+    align-self: center;
+    padding-bottom: 0;
+  }
+
+  .armory-hero-divider {
+    width: 100%;
+    height: 1px;
+  }
+
+  .armory-hero-detail-row {
+    justify-content: center;
+  }
+
+  .armory-hero-status {
+    text-align: center;
+  }
+
+  .talents-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .talents-hero-mark {
+    margin: 0 auto;
+  }
+
+}
+
+@media (max-width: 600px) {
+  .class-guides-header {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .class-guide-context {
+    justify-content: flex-start;
+  }
+
+  .gear-slot {
+    grid-template-columns: 44px 78px minmax(0, 1fr);
+  }
+
+  .profession-columns {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .profession-column:first-child {
+    border-right: 0;
+    border-bottom: 1px solid var(--color-border);
+    padding: 0 0 12px 0;
+  }
+
+  .profession-column:last-child {
+    padding-left: 0;
+  }
+
+  .phase-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .statistics-titlebar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .statistics-panel-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .raid-card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .achievements-titlebar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .achievement-summary-card {
+    grid-template-columns: 1fr;
+  }
+
+  .achievement-recent-row {
+    align-items: start;
+    grid-template-columns: 48px minmax(0, 1fr);
+  }
+
+  .achievement-recent-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .achievement-recent-heading h4 {
+    white-space: normal;
+  }
+
+  .achievement-points-badge {
+    grid-column: 2;
+    grid-row: 2;
+    justify-self: start;
+  }
+
+  .achievement-category-row {
+    grid-template-columns: 1fr;
+  }
+
+  .achievement-category-meta {
+    text-align: left;
+  }
+
+  .raid-boss-popover {
+    left: 16px;
+    max-width: calc(100vw - 80px);
+    min-width: 0;
+    right: 16px;
+  }
+
+  .statistics-resource-row {
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+
+  .statistics-resource-card {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .talent-tier-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .talent-tab-list,
+  .talent-tree-grid,
+  .glyph-group-grid,
+  .glyph-slot-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .talent-tab-label {
+    border-right: 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .talent-tab-label:last-child {
+    border-bottom: 0;
+  }
+
+  .statistics-tabs .talent-tab-list {
+    grid-template-columns: repeat(3, minmax(140px, 1fr));
+  }
+
+  .statistics-tabs .talent-tab-label {
+    border-right: 1px solid var(--color-border);
+    border-bottom: 0;
+  }
+
+  .statistics-tabs .talent-tab-label:last-child {
+    border-right: 0;
+  }
+
+  .reputation-tabs .talent-tab-list {
+    grid-template-columns: repeat(3, minmax(150px, 1fr));
+  }
+
+  .reputation-tabs .talent-tab-label {
+    border-right: 1px solid var(--color-border);
+    border-bottom: 0;
+  }
+
+  .reputation-tabs .talent-tab-label:last-child {
+    border-right: 0;
+  }
+
+  .guides-expansion-tabs .talent-tab-list {
+    grid-template-columns: 1fr;
+  }
+
+  .guides-expansion-tabs .talent-tab-label {
+    border-right: 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .guides-expansion-tabs .talent-tab-label:last-child {
+    border-bottom: 0;
+  }
+
+  .guide-link-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .guides-collection {
+    padding: 18px;
+  }
+
+  .reputation-row-main {
+    align-items: flex-start;
+    grid-template-columns: 1fr;
+  }
+
+  .raid-card-body {
+    padding: 20px 18px 18px;
+  }
+
+  .raid-mode-row {
+    grid-template-columns: 62px minmax(0, 1fr);
+  }
+}
+
+/* Keep touch targets usable even when legacy component rules set fixed heights. */
+@media (max-width: 720px) {
+  button:not([data-compact]),
+  input:not([type="checkbox"]):not([type="radio"]),
+  select:not([data-compact]),
+  textarea:not([data-compact]) {
+    min-height: 44px;
+  }
+}

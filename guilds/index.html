@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Browse guilds, factions, leaders, and member counts on the Hyjal realm."
+    />
+    <title>Guilds | WoW Companion</title>
+    
+      <meta property="og:type" content="website" />
+      <meta property="og:title" content="WoW Companion — Static Demo" />
+      <meta property="og:description" content="Explore a database-free character, guild, account, and auction house showcase." />
+      <meta property="og:image" content="https://puzzlejaguar.github.io/wow-companion/og.png" />
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:image" content="https://puzzlejaguar.github.io/wow-companion/og.png" />
+    
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/styles.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/guides.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/tables.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/armory.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/armory-statistics.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/armory-reputation.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/armory-achievements.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/armory-raids.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/armory-talents.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/realm-features.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/responsive.css?v=f93255d76aba"
+      />
+    
+    
+      <link rel="stylesheet" href="../static/css/static-demo.css?v=f93255d76aba" />
+    
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    
+    <aside class="static-demo-banner" aria-label="Static demo notice">
+      <strong>Static Demo</strong>
+      <span>Sample data only — no database or game server is connected.</span>
+    </aside>
+    
+    <header class="site-header">
+      <h1><a class="site-title" href="../">WoW Companion</a></h1>
+      <nav aria-label="Primary navigation">
+        <a href="../">Dashboard</a>
+        <a href="../phase/">Phases</a>
+        <a href="../roster/">Roster</a>
+        <a href="./" aria-current="page">Guilds</a>
+        <a href="../auction-house/">Auction House</a>
+        <a href="../guides/">Guides</a>
+        <a href="../account/">Account</a>
+      </nav>
+    </header>
+
+    <main class="container" id="main-content">
+      
+        
+      
+      
+<h2>Guilds</h2>
+
+
+
+<div class="table-toolbar guild-toolbar">
+  <input
+    type="text"
+    id="guild-search"
+    placeholder="Search guilds..."
+    class="toolbar-search"
+  />
+
+  <select
+    id="guild-faction-filter"
+    class="toolbar-filter toolbar-filter-md toolbar-filter-faction"
+    aria-label="Faction"
+  >
+    <option value="all">Faction: All</option>
+    <option value="alliance">Faction: Alliance</option>
+    <option value="horde">Faction: Horde</option>
+  </select>
+
+  <button type="button" id="guild-reset-filters" class="toolbar-reset-button">
+    Reset
+  </button>
+
+  <span id="guild-count" class="toolbar-count">
+    Showing 1 of 1 Guilds
+  </span>
+</div>
+
+<div class="data-table-wrap">
+  <table class="data-table guild-table-layout">
+    <thead>
+      <tr>
+        <th class="active-sort">
+          
+          <a
+            href="./?sort=name&amp;order=desc"
+            class="sort-header-link"
+          >
+            Guild Name &#9650;
+          </a>
+        </th>
+        <th class="">
+          
+          <a
+            href="./?sort=faction&amp;order=asc"
+            class="sort-header-link"
+          >
+            Faction 
+          </a>
+        </th>
+        <th class="">
+          
+          <a
+            href="./?sort=members&amp;order=desc"
+            class="sort-header-link"
+          >
+            Members 
+          </a>
+        </th>
+        <th class="">
+          
+          <a
+            href="./?sort=online&amp;order=desc"
+            class="sort-header-link"
+          >
+            Online 
+          </a>
+        </th>
+        <th class="">
+          
+          <a
+            href="./?sort=average_level&amp;order=desc"
+            class="sort-header-link"
+          >
+            Average Level 
+          </a>
+        </th>
+        <th class="">
+          
+          <a
+            href="./?sort=guild_master&amp;order=asc"
+            class="sort-header-link"
+          >
+            Guild Master 
+          </a>
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      
+      <tr
+        class="clickable-row"
+        data-href="../guild/keepers-of-hyjal/"
+        data-name="keepers of hyjal"
+        data-faction="alliance"
+        data-master="aegis"
+        data-members="1"
+        data-online="1"
+        data-average-level="80.0"
+      >
+        <td>
+          <a
+            href="../guild/keepers-of-hyjal/"
+            class="guild-link"
+          >
+            Keepers of Hyjal
+          </a>
+        </td>
+        <td>
+          <span class="guild-faction-text faction-alliance">
+            Alliance
+          </span>
+        </td>
+        <td>1</td>
+        <td>1</td>
+        <td>80.0</td>
+        <td>
+          
+          <a
+            href="../armory/aegis/"
+          >
+            <span
+              class="class-paladin"
+            >
+              Aegis
+            </span>
+          </a>
+          
+        </td>
+      </tr>
+      
+    </tbody>
+  </table>
+</div>
+
+<div
+  class="table-pagination"
+  id="guild-pagination"
+  aria-label="Guild pagination"
+>
+  <div class="table-page-size">
+    <label for="guild-page-size">Rows</label>
+    <select id="guild-page-size" class="toolbar-filter table-page-size-select">
+      <option value="25" selected>25</option>
+      <option value="50">50</option>
+      <option value="100">100</option>
+    </select>
+  </div>
+  <div class="table-page-controls">
+    <button type="button" id="guild-prev-page" class="table-page-button">
+      Previous
+    </button>
+    <span id="guild-page-summary" class="table-page-summary">Page 1 of 1</span>
+    <button type="button" id="guild-next-page" class="table-page-button">
+      Next
+    </button>
+  </div>
+</div>
+
+
+
+    </main>
+    <script
+      src="../static/js/site.js?v=f93255d76aba"
+      defer
+    ></script>
+    
+    <script
+      src="../static/js/static-demo.js?v=f93255d76aba"
+      defer
+    ></script>
+    
+    
+<script src="../static/js/guilds.js?v=f93255d76aba" defer></script>
+
+  </body>
+</html>

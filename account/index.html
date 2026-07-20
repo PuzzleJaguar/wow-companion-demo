@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Create or manage the account shared by WoW Companion and the Hyjal game realm."
+    />
+    <title>Account | WoW Companion</title>
+    
+      <meta property="og:type" content="website" />
+      <meta property="og:title" content="WoW Companion — Static Demo" />
+      <meta property="og:description" content="Explore a database-free character, guild, account, and auction house showcase." />
+      <meta property="og:image" content="https://puzzlejaguar.github.io/wow-companion/og.png" />
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:image" content="https://puzzlejaguar.github.io/wow-companion/og.png" />
+    
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/styles.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/guides.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/tables.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/armory.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/armory-statistics.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/armory-reputation.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/armory-achievements.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/armory-raids.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/armory-talents.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/realm-features.css?v=f93255d76aba"
+      />
+    
+      <link
+        rel="stylesheet"
+        href="../static/css/responsive.css?v=f93255d76aba"
+      />
+    
+    
+      <link rel="stylesheet" href="../static/css/static-demo.css?v=f93255d76aba" />
+    
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    
+    <aside class="static-demo-banner" aria-label="Static demo notice">
+      <strong>Static Demo</strong>
+      <span>Sample data only — no database or game server is connected.</span>
+    </aside>
+    
+    <header class="site-header">
+      <h1><a class="site-title" href="../">WoW Companion</a></h1>
+      <nav aria-label="Primary navigation">
+        <a href="../">Dashboard</a>
+        <a href="../phase/">Phases</a>
+        <a href="../roster/">Roster</a>
+        <a href="../guilds/">Guilds</a>
+        <a href="../auction-house/">Auction House</a>
+        <a href="../guides/">Guides</a>
+        <a href="./" aria-current="page">Account</a>
+      </nav>
+    </header>
+
+    <main class="container" id="main-content">
+      
+        
+      
+      
+<section class="account-shell">
+  <header class="page-header account-header">
+    <p class="eyebrow">Hyjal account services</p>
+    <h2>Enter the world</h2>
+    <p>
+      
+        Create one account for the companion site and the Hyjal game realm.
+      
+    </p>
+  </header>
+
+  
+    <div class="account-layout">
+      <section class="card account-form-card" aria-labelledby="register-heading">
+        <div class="form-heading">
+          <p class="eyebrow">New player</p>
+          <h3 id="register-heading">Create an account</h3>
+          <p>Your account will be ready to use in the game as soon as it is created.</p>
+        </div>
+        <form class="account-form" method="post" action="#" data-static-demo-action="register" data-static-demo-target="profile/">
+          <input type="hidden" name="csrf_token" value="FhSHWZu5v4PvPMGu7bkrpxlZnXjCSBCAP0DLZmgyZHk" />
+          <label for="register-username">Account name</label>
+          <input id="register-username" name="username" type="text" autocomplete="username" minlength="3" maxlength="17" pattern="[A-Za-z0-9_]+" required />
+          <span class="field-help">3–17 letters, numbers, or underscores.</span>
+
+          <label for="register-password">Password</label>
+          <input id="register-password" name="password" type="password" autocomplete="new-password" minlength="8" maxlength="16" required />
+          <span class="field-help">8–16 characters, with no spaces.</span>
+
+          <label for="register-password-confirmation">Confirm password</label>
+          <input id="register-password-confirmation" name="password_confirmation" type="password" autocomplete="new-password" minlength="8" maxlength="16" required />
+
+          <button type="submit">Create account</button>
+        </form>
+      </section>
+
+      <section class="card account-form-card account-login-card" aria-labelledby="login-heading">
+        <div class="form-heading">
+          <p class="eyebrow">Returning player</p>
+          <h3 id="login-heading">Sign in</h3>
+          <p>Use the same account name and password you use in the game client.</p>
+        </div>
+        <form class="account-form" method="post" action="#" data-static-demo-action="login" data-static-demo-target="profile/">
+          <input type="hidden" name="csrf_token" value="FhSHWZu5v4PvPMGu7bkrpxlZnXjCSBCAP0DLZmgyZHk" />
+          <label for="login-username">Account name</label>
+          <input id="login-username" name="username" type="text" autocomplete="username" maxlength="17" required />
+
+          <label for="login-password">Password</label>
+          <input id="login-password" name="password" type="password" autocomplete="current-password" maxlength="16" required />
+
+          <button type="submit">Sign in</button>
+        </form>
+      </section>
+    </div>
+  
+</section>
+
+    </main>
+    <script
+      src="../static/js/site.js?v=f93255d76aba"
+      defer
+    ></script>
+    
+    <script
+      src="../static/js/static-demo.js?v=f93255d76aba"
+      defer
+    ></script>
+    
+    
+<script src="../static/js/account.js?v=f93255d76aba" defer></script>
+
+  </body>
+</html>
